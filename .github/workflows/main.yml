@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unpack
-        run: unzip -q P30Studio.zip
+        run: unzip -q "$(ls -d P30Studio* | head -n1)" 
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
